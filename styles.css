@@ -5,9 +5,19 @@
 }
 body{
     background-color: aqua;
+    font-family: cursive;
+    margin-right: 25px;
+    margin-left: 25px;
 }
 .heading{
     font-size: 50px;
     text-align: center;
     font-family: cursive;
+}
+.footer{
+    border: none;
+    border-radius: 15px;
+    background-color: aquamarine;
+    padding: 20px;
+    text-align: center;
 }
