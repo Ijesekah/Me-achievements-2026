@@ -7,17 +7,71 @@ body{
     background-color: aqua;
     font-family: cursive;
     margin-right: 25px;
-    margin-left: 25px;
+     margin-left: 25px;
+     line-height: 50x;
 }
-.heading{
+#typewriter{
     font-size: 50px;
     text-align: center;
     font-family: cursive;
 }
+#typewriter::after{
+    content: "|";
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink{
+    0%, 100% {opacity: 0.1;}
+}
+#edu{
+    border: blue 1px solid;
+    border-radius: 10px;
+    background-color: aquamarine;
+    padding-left: 15px;
+}
+#per{
+    border: blue 1px solid;
+    border-radius: 10px;
+    background-color: aquamarine;
+    padding-left: 15px ;
+}
+#past{
+    border-radius: 10px;
+    background-color: aquamarine;
+    padding-left: 10px;
+    margin-left: 8px;
+}
+#uli{
+    list-style: "✔";
+}
+#end{
+    margin-left: 8px;
+}
+#celebrateBtn{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#celebrateBtn:hover{
+    color: blue;
+    background-color: white;
+}
+#celebrateBtn:active{
+    color:white;
+    background-color: blue;
+}
 .footer{
     border: none;
-    border-radius: 15px;
+    border-radius: 10px;
     background-color: aquamarine;
     padding: 20px;
     text-align: center;
+    border: blue 1px solid;
+    margin-bottom: 20px;
 }
