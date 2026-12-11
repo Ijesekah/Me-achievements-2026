@@ -12,7 +12,7 @@ function typeWriter() {
 
 window.addEventListener("load", typeWriter);
 
-constcelebratiomBtn = document.getElementById("celebrateBtn");
+const celebrationBtn = document.getElementById("celebrateBtn");
 celebrationBtn.addEventListener("click", () => {
     confetti({
         particleCount: 200,
@@ -22,6 +22,16 @@ celebrationBtn.addEventListener("click", () => {
 });
 
 setTimeout(() => {
-    confetti
-}
-)
+    confetti({
+        particleCount: 100,
+        angle: 60,
+        spread: 60,
+        origin: { x: 0 }
+    });
+    confetti({
+        particleCount: 100,
+        angle: 120,
+        spread: 60,
+        origin: { x: 1 }
+    });
+}, 300);
